@@ -1,0 +1,22 @@
+MediMind AI/
+├── backend/
+│   ├── app.py
+│   ├── agents/
+│   │   └── workflow.py
+├── frontend/
+│   ├── index.html
+│   └── assets/
+│       ├── styles.css
+│       └── app.js
+├── tests/
+│   └── test_app.py
+├── docs/
+│   ├── API.md
+│   ├── ARCHITECTURE.md
+│   └── PROJECT_STRUCTURE.txt
+├── sample_reports/
+│   └── README.md
+├── .env.example
+├── .gitignore
+├── README.md
+└── requirements.txt

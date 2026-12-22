@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#effaf8">
+  <title>MediMind AI — Smarter Healthcare, Better Tomorrow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div id="loginScreen" class="login-screen">
+    <div class="login-visual">
+      <div class="login-brand">
+        <div class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4.5 20.1 4.5 11.7A6.2 6.2 0 0 1 16 8.2a6.2 6.2 0 0 1 11.5 3.5C27.5 20.1 16 27 16 27Z"/><path d="M7.5 15h5l2-4.5 3.3 10 2.1-5.5h4.6"/></svg></div>
+        <div><strong>MediMind <em>AI</em></strong><small>Healthcare Assistant</small></div>
+      </div>
+      <div class="login-copy">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <span class="eyebrow">AGENTIC HEALTHCARE</span>
+        <h1>Smarter healthcare,<br><strong>better tomorrow.</strong></h1>
+        <p>Your personal AI-powered health companion.<br>One platform. Many specialized agents.</p>
+      </div>
+      <div class="agent-orbit" aria-hidden="true">
+        <span class="orbit-node n1">Rx</span><span class="orbit-node n2">▤</span>
+        <span class="orbit-node n3">♥</span><span class="orbit-node n4">AI</span>
+      </div>
+    </div>
+    <div class="login-form-wrap">
+      <div class="login-box">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-language="en">English</button>
+          <button type="button" data-language="te">తెలుగు</button>
+        </div>
+        <span class="demo-pill">SYNTHETIC DEMO ACCESS</span>
+        <h2 id="authHeading">Create your account</h2>
+        <p id="authDescription">Create a secure account for your MediMind workspace.</p>
+        <button id="demoLogin" class="primary wide">Enter Demo Workspace <span>→</span></button>
+        <div class="divider"><span>or use your account</span></div>
+        <form id="registerForm">
+          <label>Full name<input type="text" name="name" id="registerName" maxlength="100" placeholder="Your full name" autocomplete="name" required></label>
+          <label>Username<input type="text" name="username" id="registerUsername" minlength="3" maxlength="30" placeholder="Choose a unique username" autocomplete="username" required><small class="field-hint">3–30 letters, numbers, dots, underscores, or hyphens</small></label>
+          <label>Password<div class="password-field"><input type="password" id="registerPassword" name="password" maxlength="128" autocomplete="new-password" required><button type="button" class="password-toggle" data-toggle="registerPassword">Show</button></div></label>
+          <div class="password-rules" id="passwordRules">
+            <span data-rule="length">○ At least 12 characters</span>
+            <span data-rule="lower">○ Lowercase letter</span>
+            <span data-rule="upper">○ Uppercase letter</span>
+            <span data-rule="number">○ Number</span>
+            <span data-rule="symbol">○ Symbol</span>
+          </div>
+          <label>Confirm password<div class="password-field"><input type="password" id="confirmPassword" name="confirm_password" maxlength="128" autocomplete="new-password" required><button type="button" class="password-toggle" data-toggle="confirmPassword">Show</button></div></label>
+          <button class="primary wide" type="submit">Create Account <span>→</span></button>
+          <p class="auth-switch">Already have an account? <button type="button" id="showLogin">Sign in</button></p>
+        </form>
+        <form id="loginForm" class="hidden">
+          <label>Username<input type="text" id="loginUsername" placeholder="Your username" autocomplete="username" required></label>
+          <label>Password<div class="password-field"><input type="password" id="loginPassword" autocomplete="current-password" required><button type="button" class="password-toggle" data-toggle="loginPassword">Show</button></div></label>
+          <button class="primary wide" type="submit">Sign in</button>
+          <p class="auth-switch">New to MediMind? <button type="button" id="showRegister">Create an account</button></p>
+        </form>
+        <small class="privacy-note">Demo data is fictional. Never enter real patient or medication information.</small>
+      </div>
+    </div>
+  </div>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4.5 20.1 4.5 11.7A6.2 6.2 0 0 1 16 8.2a6.2 6.2 0 0 1 11.5 3.5C27.5 20.1 16 27 16 27Z"/><path d="M7.5 15h5l2-4.5 3.3 10 2.1-5.5h4.6"/></svg></div>
+        <div><strong>MediMind <em>AI</em></strong><small>Healthcare Assistant</small></div>
+      </div>
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" data-page="dashboard"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><b>Dashboard</b></button>
+        <button class="nav-item" data-page="chat"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2 1-4A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg></span><b>AI Health Chat</b></button>
+        <button class="nav-item" data-page="reminders"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v18H8zM5 6H3v12h2M19 6h2v12h-2M10 8h4M10 12h4"/></svg></span><b>Medicine Reminders</b></button>
+        <button class="nav-item" data-page="reports"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg></span><b>Medical Reports</b></button>
+        <button class="nav-item" data-page="appointments"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h6"/></svg></span><b>Doctor Appointments</b></button>
+        <button class="nav-item" data-page="tracker"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.9 4.9 0 0 1 12 6.2a4.9 4.9 0 0 1 8.8 2.5Z"/><path d="M6.5 12h3l1.5-3 2.3 6 1.5-3h3"/></svg></span><b>Health Tracker</b></button>
+        <button class="nav-item" data-page="agents"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2M22 12h-2M12 22v-2M2 12h2"/></svg></span><b>Agent Activity</b></button>
+        <button class="nav-item" data-page="profile"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0M19 4v4M17 6h4"/></svg></span><b>Profile</b></button>
+        <button class="nav-item" data-page="settings"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.3 1-1.5 2.6-1.6-.6a8 8 0 0 1-1.7 1l-.3 1.7h-3l-.3-1.7a8 8 0 0 1-1.7-1l-1.6.6-1.5-2.6 1.3-1a8 8 0 0 1 0-2l-1.3-1 1.5-2.6 1.6.6a8 8 0 0 1 1.7-1L12 7.3h3l.3 1.7a8 8 0 0 1 1.7 1l1.6-.6 1.5 2.6-1.3 1a8 8 0 0 1 .6 1Z"/></svg></span><b>Settings</b></button>
+      </nav>
+      <button id="privacyShortcut" class="sidebar-privacy" type="button">
+        <span class="privacy-shield" aria-hidden="true">✓</span>
+        <span><b>Privacy & access audit</b><small>Review access in Settings</small></span>
+        <span class="privacy-arrow" aria-hidden="true">→</span>
+      </button>
+      <div class="sidebar-footer">
+        <div class="ai-status"><i></i><span>AI System <strong id="aiModeStatus">Checking…</strong></span></div>
+        <div class="disclaimer">Educational demo only<br>Not medical diagnosis</div>
+        <button id="logoutButton" class="logout-button">⇥ <span>Log out</span></button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button id="menuButton" class="icon-button mobile-menu" aria-label="Open menu">☰</button>
+        <div class="today"><span id="todayDate"></span></div>
+        <div class="topbar-search">
+          <label class="sr-only" for="doctorSearch">Search doctors or departments</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="doctorSearch" type="search" placeholder="Search doctors or departments…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="doctorSearchResults" aria-expanded="false">
+          <div id="doctorSearchResults" class="doctor-search-results" role="listbox" hidden></div>
+        </div>
+        <div class="top-actions">
+          <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" data-language="en">English</button>
+            <button type="button" data-language="te">తెలుగు</button>
+          </div>
+          <button id="themeButton" class="icon-button" aria-label="Toggle theme">◐</button>
+          <button id="notificationButton" class="icon-button notification" aria-label="Notifications">♢<i></i></button>
+          <button class="user-chip" data-page="profile"><div class="avatar" id="topAvatar">AM</div><span><b id="topName">Alex Morgan</b><small>Demo Patient</small></span><i>⌄</i></button>
+        </div>
+      </header>
+      <div id="pageContainer" class="page-container"></div>
+    </main>
+  </div>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card"><button id="modalClose" class="modal-close">×</button><div id="modalContent"></div></div>
+  </div>
+  <div id="toastRegion" class="toast-region"></div>
+  <script src="/assets/i18n.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
